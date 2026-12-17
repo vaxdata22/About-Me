@@ -25,3 +25,4 @@
 💼 **Portfolio & GitHub**: [github.com/vaxdata22](https://github.com/vaxdata22)  
 📩 **Email**: donatus.enebuse@gmail.com]  
 🌐 **LinkedIn**: [linkedin.com/in/donatus-enebuse](https://linkedin.com/in/donatus-enebuse)  
+🌐 **Simera Professional Key ID**: [1079171](https://talent.simera.io/spk/n4oze281ce8332297f74a4733bc434b4dba8)
